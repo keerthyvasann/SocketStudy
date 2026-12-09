@@ -1,4 +1,6 @@
 # Ex.No:1a  			Study of Socket Programming
+name 
+ref
 
 ## Aim: 
 To perform a study on Socket Programming
