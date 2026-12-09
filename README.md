@@ -1,5 +1,8 @@
 # Ex.No:1a  			Study of Socket Programming
 
+Name ;Keerthyvasan G
+Reg no. 212224210011
+
 ## Aim: 
 To perform a study on Socket Programming
 ## Introduction:
